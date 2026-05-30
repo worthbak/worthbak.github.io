@@ -28,11 +28,11 @@ title: Session 26 - The Adamantine Dagger and the Descent
 - Found Orthovier at his leather shop and returned the adamantine dagger from Session 2
 - Dafis (Nat 20 Arcana): the dagger is connected to the *power* the Seal contains — a "mirror" of the Hunger
 - Orthovier confirmed he is a Margaster — left the family because of their slaving and devil-dealing; not the first to flee (his uncle was killed for it)
-- Wanted the dagger back to destroy it. Ancestors were Sword Coast barbarians; they called the bound evil "Gruffsh" — barbarian for *screaming*
+- Wanted the dagger back to destroy it. Ancestors were Sword Coast barbarians; they called the bound evil "gruff" — barbarian for *screaming*
 
 ### Foehammer's Forge — Destroying the Dagger
 
-- Walked it to Gelrin Foehammer's shop (Session 1 blacksmith, partly rebuilt after the giant attack)
+- Walked it to Foehammer's shop (Session 1 blacksmith, partly rebuilt after the giant attack)
 - Orthovier plunged the dagger into molten slag; it resisted and heated red
 - Shelf saw a vision in the blade — a massive bloodshot eye on an inky-black creature reached for his mind, trying to compel him to stab Orthovier and seize the dagger. Made the DC 18 Cha save with a 28
 - Pushing past the compulsion, Shelf saw the creature's *intent*: a vision of a massive anti-matter being descending on Baldur's Gate, deleting the city brick by brick. This is the Hunger / the Unbound the Watcher described
@@ -41,21 +41,21 @@ title: Session 26 - The Adamantine Dagger and the Descent
 ### Orthovier's Intel on Xamlyn
 
 - **Thornhold** is the destination — Xamlyn has wanted the family's ancestral fortress back for a century; given to the **Forgeright** dwarven clan when the Margasters were ousted from Waterdeep
-- **Drow correspondence:** Xamlyn has been corresponding with Drow from Menzobarranzan — the rumored Underdark passage is real
+- **Drow correspondence:** Xamlyn has been corresponding with Drow from Menzoberranzan — the rumored Underdark passage is real
 - **Family makeup:** Xamlyn = mastermind, "all her wood behind one arrow"; Brennan = bodyguard brother; the niece is a 15-year-old powerful mage but won't split off. They move as a unit
 - Orthovier taught Shelf the **Thornhold teleportation sigil** (deep in the fortress; Margasters have it too)
 
 ### Waterdeep — Harper Drop and the High Road North
 
 - Decided not to use the Thornhold sigil cold (likely ambush). Burned Shelf's 5th-level slot to teleport from Triboar to **Waterdeep** (Harper sigil) instead
-- Landed in a damp basement under a Harper fishmonger front; met **Meiril**, the Waterdeep night-shift handler
+- Landed in a damp basement under a Harper fishmonger front; met **Mirelle**, the Waterdeep night-shift handler
 
-**What Meiril told us:**
+**What Mirelle told us:**
 - Smoke seen rising from Thornhold **two days ago**; Forgeright banner pulled down
-- Two undercover Harpers — **Joffrey and Nebrontis** — sent to investigate a day ago; no word back
+- Two undercover Harpers — **Joffre and Nebrontis** — sent to investigate a day ago; no word back
 - High road north = 1 day, exposed. Marsh route = 4 days, patrolled by some magical bandit charging tolls (filed for return trip)
 
-- Hired wagon, horses, and Dafis disguised himself as *William* the wagon-loving stableman who refused to be parted from it
+- Hired wagon, horses, and Norble disguised himself as *William* the wagon-loving stableman who refused to be parted from it
 - Loaded with empty barrels for cover; rode through the night
 
 ### Thornhold
@@ -70,17 +70,17 @@ title: Session 26 - The Adamantine Dagger and the Descent
 - Thora is coming with us to recover the prisoners and spill Margaster blood
 
 **Hildeg the Survivor:**
-- One eye, conscious through the occupation. No drow physically present, but Margasters were heard naming **Yinrith** and **Vorsylla**
+- One eye, conscious through the occupation. No drow physically present, but Margasters were heard naming **Yenrith** and **Vorsylla**
 
 **Investigation findings:**
 - Hidden teleportation circle behind a false wall in the servants' quarters, accessed via the lower dungeon
 - The Margasters were rushed and dropped:
   - **A hand-drawn Underdark map** marking their route from below Thornhold — paths to avoid, mushroom groves, leading somewhere specific
-  - **A torn page of dwarven history** referencing **Maergera**, a fire primordial whose heat dwarves have used for eons to forge the purest adamantine
+  - **A torn page of dwarven history** referencing **Maegera**, a fire primordial whose heat dwarves have used for eons to forge the purest adamantine
 
 **Theory:**
 - Zalto needs some Vonindod power source he can't get from the Zhentarim anymore
-- Maergera fits — a captive fire primordial gives Zalto what he needs without him having to use the Ember Crown
+- Maegera fits — a captive fire primordial gives Zalto what he needs without him having to use the Ember Crown
 - The hard part isn't *finding* a primordial — it's *transporting* one. The drow can move it through the Underdark
 - This is likely what Xamlyn is brokering. Cut this off and Zalto stays stuck
 
@@ -93,12 +93,12 @@ title: Session 26 - The Adamantine Dagger and the Descent
 
 ### Cliffhanger
 
-- Half a day to a day behind Xamlyn somewhere ahead of us: Drow Yinrith and Forilla, five captive dwarves, two wounded cambions, a fire primordial deal in progress
+- Half a day to a day behind Xamlyn somewhere ahead of us: Drow Yenrith and Vorsylla, five captive dwarves, two wounded cambions, a fire primordial deal in progress
 - Open option: third-party drow vs. duergar if the politics line up
 
 ### Key Questions Going Forward
 
-- Is Maergera the actual offer, or is the drow deal about something else?
+- Is Maegera the actual offer, or is the drow deal about something else?
 - Can we intercept before the deal closes?
 - What are the drow getting — payment, slaves, an artifact?
 - Are Joffre and Nebrontis alive down here?
@@ -108,6 +108,6 @@ title: Session 26 - The Adamantine Dagger and the Descent
 - Shelf: Thornhold teleportation sigil
 - Party: hilt of the destroyed adamantine dagger (lineage research)
 - Party: hand-drawn Underdark map of Xamlyn's route
-- Party: dwarven history page referencing **Maergera**, fire primordial
-- Pickpocket haul: ~67 gp combined
+- Party: dwarven history page referencing **Maegera**, fire primordial
+- Pickpocket haul: ~43 gp combined
 - 2 basic healing potions (from Varg)
