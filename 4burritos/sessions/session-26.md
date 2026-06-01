@@ -55,19 +55,19 @@ title: Session 26 - The Adamantine Dagger and the Descent
 - Two undercover Harpers — **Joffre and Nebrontis** — sent to investigate a day ago; no word back
 - High road north = 1 day, exposed. Marsh route = 4 days, patrolled by some magical bandit charging tolls (filed for return trip)
 
-- Hired wagon, horses, and Norble disguised himself as *William* the wagon-loving stableman who refused to be parted from it
+- Hired wagon, horses, and Dafis disguised himself as *William* the wagon-loving stableman who refused to be parted from it
 - Loaded with empty barrels for cover; rode through the night
 
 ### Thornhold
 
 - Forgeright banner has been re-raised — they retook the position
 - Played merchants at the checkpoint; cover collapsed instantly, but "Margaster" was the magic word and the guards lit up
-- Disarmed and escorted in; William stayed with the wagon
+- Disarmed and escorted in; William (Dafis) tried to stay with the wagon
 
 **Thora Stoneshaft (Forgeright captain):**
 - Margasters teleported in two days ago — 12-hour occupation. ~15-20 dwarves on duty: 10 killed, 5 taken prisoner
 - Margaster force: 3 humans, 2 cambions (gravely wounded but escaped), 2 unidentified fighters
-- Thora is coming with us to recover the prisoners and spill Margaster blood
+- Thora is coming with the party to recover the prisoners and spill Margaster blood
 
 **Hildeg the Survivor:**
 - One eye, conscious through the occupation. No drow physically present, but Margasters were heard naming **Yenrith** and **Vorsylla**
