@@ -11,7 +11,7 @@ title: Session 25 - Intelligence Gathering in Everlund
 
 - Recapped session 24: party declined Asmodeus's contract, he activated the Margasters as backup agents
 - Asmodeus pulled the Margasters' protections back into Hell — literally set their Silverymoon estate on fire with brimstone
-- Party escaped via Velaxis's chariot; Margasters escaped separately via flash of light from carriage house (likely teleportation)
+- Party escaped via Valaxis's chariot; Margasters escaped separately via flash of light from carriage house (likely teleportation)
 - Xamlyn Margaster was seen grabbing a satchel of documents before fleeing
 - Party confirmed at Level 9
 
@@ -26,8 +26,8 @@ title: Session 25 - Intelligence Gathering in Everlund
 
 ### Arrival in Everlund
 
-- Velaxis dropped the party at Moongleam Tower rooftop; Harper guards alarmed by the hell-chariot but recognized the party's Harper pins
-- Velaxis departed (left a "sending stone" — defecated on the floor; Roy collected both turds)
+- Valaxis dropped the party at Moongleam Tower rooftop; Harper guards alarmed by the hell-chariot but recognized the party's Harper pins
+- Valaxis departed (left a "sending stone" — defecated on the floor; Roy collected both turds)
 - Nightmare horses remained behind, disenchanted
 - Dafis introduced himself to the group; party clocked his Eladrin nature (green hair, light skin — spring season); Roy's centaur disguise held up under scrutiny
 
@@ -118,4 +118,4 @@ title: Session 25 - Intelligence Gathering in Everlund
 - Dafis: Ice Rune Shard attuned (from Ulrik — freezes 10ft sphere of water as action)
 - Shelf: All six Harper teleportation sigils
 - Dafis & Norble: Harper pins
-- Roy: Two Velaxis sending-stone turds (functionality TBD)
+- Roy: Two Valaxis sending-stone turds (functionality TBD)
